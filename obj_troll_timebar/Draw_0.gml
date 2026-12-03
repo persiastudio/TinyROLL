@@ -1,1 +1,1 @@
-krnl_ATCS(id, 1);
+krnl_render(id, 1);
