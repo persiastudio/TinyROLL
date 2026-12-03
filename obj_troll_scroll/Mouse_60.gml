@@ -1,3 +1,4 @@
+if (krnl_check_blocking() || !krnl_box_get_active(krnl_guess_box(Box))){exit;}
 with (obj_troll_base)
 {
     if scroll_offset > 0

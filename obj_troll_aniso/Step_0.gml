@@ -1,0 +1,1 @@
+image_index = slctr_img(TROLL_CFG_Aniso);

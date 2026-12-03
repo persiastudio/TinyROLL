@@ -1,5 +1,6 @@
 image_index = ThmGrID mod 3;
 
+if (krnl_check_blocking() || !krnl_box_get_active(krnl_guess_box(Box)) || TROLL_CFG_FScrn){exit;}
 var base    = obj_troll_base;
 var bar     = obj_troll_scrollbar;
 var max_off = max(1, base.video_count - array_length(base.selectors));

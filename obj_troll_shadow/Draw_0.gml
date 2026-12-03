@@ -2,7 +2,7 @@ draw_self();
 
 // Desenhar barra de tempo e textos
 draw_set_font(fnt_carlito_12b);
-draw_set_colour(ThmText);
+draw_set_colour(TextCol);
 draw_set_halign(fa_left);
 
 var time = tinyecho_format_duration(TROLL_STT_CrPos) + "/" + tinyecho_format_duration(TROLL_STT_TTime);

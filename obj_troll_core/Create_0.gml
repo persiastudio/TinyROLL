@@ -21,8 +21,10 @@ TROLL_STT_CrPos = 0;
 instance_create_layer(
     obj_troll_vframe.x + obj_troll_vframe.sprite_width / 2,
     obj_troll_vframe.bbox_bottom - 26,
-    BmLayer[Box + 1], obj_troll_shadow, {Box: Box + 1, Layer: Layer}
+    BmLayer[Box + 1], obj_troll_shadow, {Box: Box + 1}
 );
 
-instance_create_layer(x + obj_troll_vframe.sprite_width / 2,  y + obj_troll_vframe.sprite_height / 2, BmLayer[Box + 1], obj_troll_playbutton, {Box: Box + 1, Layer: Layer});
+instance_create_layer(x + obj_troll_vframe.sprite_width / 2,  y + obj_troll_vframe.sprite_height / 2, BmLayer[Box + 1], obj_troll_playbutton, {Box: Box + 1});
+instance_create_layer(obj_troll_playbutton.x - 72, obj_troll_playbutton.y, BmLayer[Box + 1], obj_troll_rewind, {Box: Box + 1});
+instance_create_layer(obj_troll_playbutton.x + 72, obj_troll_playbutton.y, BmLayer[Box + 1], obj_troll_ffwrd, {Box: Box + 1});
 instance_create_layer(BsmLeft, BsmtTop, BmLayer[Box], obj_troll_black, {Box: Box, Layer: Layer});

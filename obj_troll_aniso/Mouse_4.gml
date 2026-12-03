@@ -1,0 +1,1 @@
+TROLL_CFG_Aniso = !TROLL_CFG_Aniso;

@@ -14,19 +14,19 @@ instance_create_layer
 (
     vframe.x + vframe.sprite_width / 2,
     vframe.y + vframe.sprite_height / 2 - 55,
-    BmLayer[Box + 1], obj_troll_timebar, {Box: Box + 1, Layer: Layer}
+    BmLayer[Box + 1], obj_troll_timebar, {Box: Box + 1}
 );
 
 instance_create_layer
 (
     core.x + vframe.sprite_width - 48,
     core.y + vframe.sprite_height - 48,
-    BmLayer[Box + 1], obj_troll_fsc, {Box: Box + 1, Layer: Layer}
+    BmLayer[Box + 1], obj_troll_fsc, {Box: Box + 1}
 );
 
 instance_create_layer
 (
     core.x + vframe.sprite_width - 88,
     core.y + vframe.sprite_height - 48,
-    BmLayer[Box + 1], obj_troll_loop, {Box: Box + 1, Layer: Layer}
+    BmLayer[Box + 1], obj_troll_loop, {Box: Box + 1}
 );
